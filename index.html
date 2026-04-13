@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | Worapach Mapatho</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600;700&family=Orbitron:wght@400;700;900&family=IBM+Plex+Sans+Thai:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- CUSTOM CURSOR -->
+  <div id="cursor"></div>
+  <div id="cursor-ring"></div>
+
+  <!-- SCROLL PROGRESS BAR -->
+  <div id="scroll-progress"></div>
+
+  <!-- LOADING SCREEN -->
+  <div id="loader">
+    <div class="loader-text">INITIALIZING...</div>
+    <div class="loader-bar">
+      <div class="loader-fill"></div>
+    </div>
+    <div class="loader-pct" id="loader-pct">0%</div>
+    <div class="loader-dots">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+
+  <!-- MATRIX BACKGROUND -->
+  <canvas id="matrix-canvas"></canvas>
+
+  <!-- PARTICLE BACKGROUND -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- NAVBAR -->
+  <nav id="navbar">
+    <div class="nav-logo">
+      <span>&lt;</span>PROFILE<span>/&gt;</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#Home" class="active">Home</a></li>
+      <li><a href="#About">About</a></li>
+      <li><a href="#Skills">Skills</a></li>
+      <li><a href="#Projects">Achievements</a></li>
+      <li><a href="#Contact">Contact</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- MOBILE NAV -->
+  <div id="mobile-nav">
+    <a href="#Home">// Home</a>
+    <a href="#About">// About</a>
+    <a href="#Skills">// Skills</a>
+    <a href="#Projects">// Achievements</a>
+    <a href="#Contact">// Contact</a>
+  </div>
+
+  <!-- ==================== HERO ==================== -->
+  <section id="Home">
+    <div class="hero-flex">
+      <div class="hero-inner reveal">
+        <div class="hero-pre">MY WEB SITE</div>
+        <h1 class="hero-name">WORAPACH<br>MAPATHO</h1>
+        <div class="hero-role">
+          &lt; <span id="typed-text"></span><span class="cursor-blink"></span> /&gt;
+        </div>
+        <p class="hero-desc">
+          ผมเป็นคนที่ชอบในด้าน
+          <strong class="text-cyan">Digital</strong> และ
+          <strong class="text-green">technology</strong>.
+          ศึกษาค้นคว้าและพัฒนาตัวเองมาจนถึงปัจจุบัน
+        </p>
+        <div class="hero-btns">
+          <a href="https://www.facebook.com/wroapach.mapatho/?locale=th_TH" class="btn btn-primary">MY-FACEBOOK</a>
+          <a href="https://www.instagram.com/worapac1h/" class="btn btn-outline">MY-INSTAGRAM</a>
+        </div>
+      </div>
+      <!-- Terminal Animation (Right Side) -->
+      <div class="hero-terminal-wrap">
+        <div class="hero-terminal">
+          <div class="term-bar">
+            <span class="term-dot dot-red"></span>
+            <span class="term-dot dot-yellow"></span>
+            <span class="term-dot dot-green"></span>
+            <span class="term-title">bash</span>
+          </div>
+          <div class="term-body" id="term-body">
+            <span class="term-prompt">$</span> <span id="term-type"></span><span class="term-cursor">█</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    </div>
+    <div class="scroll-down">
+      <div class="scroll-down-line"></div>
+      SCROLL
+    </div>
+  </section>
+
+  <!-- ==================== ABOUT ==================== -->
+  <section id="About">
+    <div class="about-grid reveal">
+      <div class="about-img-wrap">
+        <div class="avatar">
+          <div class="avatar-inner">
+            <img src="img/Portfolio Chula แก้.png" alt="Avatar">
+          </div>
+        </div>
+        <div class="about-status-center">
+          <div class="about-status-label">STATUS ENGINEERING</div>
+          <div class="about-status-value">
+            <span class="text-green">●</span> Worapach Mapatho
+          </div>
+        </div>
+      </div>
+      <div class="about-content">
+        <span class="section-label">About Me</span>
+        <h2 class="section-title">ทำไมถึงสนใจด้าน <span class="accent">Digital</span><br>and technology</h2>
+        <div class="section-divider"></div>
+        <p class="about-text">
+          Hi! I'm <strong>Worapach Mapatho</strong>, เทคโนโลยีและอิเล็กทรอนิกส์เป็นสิ่งที่ผมสนใจ
+          เพราะสามารถเปลี่ยนไอเดียให้กลายเป็นของจริงได้
+          ผมได้เรียนรู้การคิดอย่างเป็นระบบ การแก้ปัญหา และการพัฒนาทักษะใหม่ ๆ จากการลงมือทำ
+          ยิ่งได้ทดลองสร้างหรือเขียนโปรแกรมควบคุมอุปกรณ์ ยิ่งทำให้รู้สึกสนุกและท้าทายมากขึ้น
+        </p>
+        <p class="about-text">
+          นอกจากนี้ เทคโนโลยียังมีบทบาทสำคัญในการพัฒนาสังคมและคุณภาพชีวิตของผู้คน
+          การได้มีส่วนในการสร้างหรือพัฒนาเทคโนโลยีทำให้ผมรู้สึกว่าตัวเองมีคุณค่า
+          ความสนใจนี้จึงเป็นแรงผลักดันให้ผมอยากพัฒนาตนเองและสร้างนวัตกรรมในอนาคต
+        </p>
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-num" data-count="18">0</div>
+            <div class="stat-label">Years Old</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">ongfrong</div>
+            <div class="stat-label">Nickname</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num" data-count="12">0</div>
+            <div class="stat-label">Grade (M.6)</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SKILLS ==================== -->
+  <section id="Skills">
+    <div class="skills-inner reveal">
+      <h2 class="section-title">My <span class="accent">Skills</span></h2>
+      <div class="section-divider"></div>
+      <div class="skills-grid">
+        <div class="skill-category">
+          <div class="skill-cat-title">PROGRAMMING</div>
+          <div class="skill-item">
+            <div class="skill-info"><span>C / C++ / C#</span><span class="skill-pct">90%</span></div>
+            <div class="skill-bar">
+              <div class="skill-fill fill-cyan" data-width="90"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>PYTHON</span><span class="skill-pct">80%</span></div>
+            <div class="skill-bar">
+              <div class="skill-fill fill-green" data-width="80"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>HTML / CSS</span><span class="skill-pct">95%</span></div>
+            <div class="skill-bar">
+              <div class="skill-fill fill-cyan" data-width="95"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>JAVA Script</span><span class="skill-pct">85%</span></div>
+            <div class="skill-bar">
+              <div class="skill-fill fill-purple" data-width="85"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>PHP</span><span class="skill-pct">70%</span></div>
+            <div class="skill-bar">
+              <div class="skill-fill fill-purple" data-width="70"></div>
+            </div>
+          </div>
+        </div>
+        <div class="skill-category">
+          <div class="skill-cat-title">ROBOTICS</div>
+          <div class="skill-item">
+            <div class="skill-info"><span>ARDUINO</span><span class="skill-pct">95%</span></div>
+            <div class="skill-bar">
+              <div class="skill-fill fill-green" data-width="88"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>MICROROS</span><span class="skill-pct">80%</span></div>
+            <div class="skill-bar">
+              <div class="skill-fill fill-cyan" data-width="82"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>MICROCONTROLLER</span><span class="skill-pct">90%</span></div>
+            <div class="skill-bar">
+              <div class="skill-fill fill-purple" data-width="90"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>SYSTEM DESIGN</span><span class="skill-pct">90%</span></div>
+            <div class="skill-bar">
+              <div class="skill-fill fill-pink" data-width="90"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>COMPLEX PROBLEM </span><span class="skill-pct">86%</span></div>
+            <div class="skill-bar">
+              <div class="skill-fill fill-pink" data-width="86"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PROJECTS ==================== -->
+  <section id="Projects">
+    <div class="projects-inner reveal">
+      <span class="section-label">My Achievements</span>
+      <h2 class="section-title">Competition <span class="accent">Highlights</span></h2>
+      <div class="section-divider"></div>
+      <div class="projects-grid">
+        <!-- International Competition -->
+        <div class="project-card">
+          <div class="proj-num">01</div>
+          <div class="proj-img-wrap">
+            <img src="img/เเข่งหุ่นยนต์ มจพ. นานาชาติ ที่สาม_1.jpg" alt="Robotics International" class="proj-img">
+          </div>
+          <div class="proj-title">🥉 การแข่งขัน Robotics ระดับนานาชาติ</div>
+          <p class="proj-desc">คว้ารางวัลอันดับ 3 ในการแข่งขันหุ่นยนต์ระดับนานาชาติ ณ
+            มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าพระนครเหนือ (มจพ.)</p>
+          <div class="proj-tags">
+            <span class="tag tag-cyan">International</span>
+            <span class="tag tag-green">Robotics</span>
+          </div>
+        </div>
+
+        <!-- National Competition -->
+        <div class="project-card">
+          <div class="proj-num">02</div>
+          <div class="proj-img-wrap">
+            <img src="img/อปท.ระดับประเทศ_1.jpg" alt="National Robotics" class="proj-img">
+          </div>
+          <div class="proj-title">🥉 การแข่งขันหุ่นยนต์ระดับประเทศ (อปท.)</div>
+          <p class="proj-desc">ตัวแทนเข้าแข่งขันและคว้ารางวัลระดับประเทศ ในการแข่งขันหุ่นยนต์ขององค์กรปกครองส่วนท้องถิ่น
+          </p>
+          <div class="proj-tags">
+            <span class="tag tag-cyan">National</span>
+            <span class="tag tag-green">DLA</span>
+          </div>
+        </div>
+
+        <!-- Royal Trophy Competition -->
+        <div class="project-card">
+          <div class="proj-num">03</div>
+          <div class="proj-img-wrap">
+            <img src="img/497507217_9773228116096712_8197155223315811489_n.jpg" alt="Royal Trophy" class="proj-img">
+          </div>
+          <div class="proj-title">🥇 การแข่งขันหุ่นยนต์ชิงถ้วยพระราชทาน</div>
+          <p class="proj-desc">รางวัลชนะเลิศอันดับ 1 ในการแข่งขันหุ่นยนต์ชิงถ้วยพระราชทาน ประจำปี</p>
+          <div class="proj-tags">
+            <span class="tag tag-cyan">Winner</span>
+            <span class="tag tag-purple">Royal Trophy</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CONTACT ==================== -->
+  <section id="Contact">
+    <div class="contact-grid reveal">
+      <div class="contact-info">
+        <span class="section-label">Get In Touch</span>
+        <h2 class="section-title">My <span class="accent">Contact</span></h2>
+        <div class="section-divider"></div>
+        <!-- <p>Have a project in mind? I'm currently available for freelance work and full-time positions. Let's build
+          something amazing!</p> -->
+        <div class="contact-detail">
+          <div class="contact-icon">📧</div>
+          <span>frongky2557@gmail.com</span>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-icon">📍</div>
+          <span>Chainat, Thailand</span>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-icon">🕒</div>
+          <span>Mon–Fri, 9AM – 6PM ICT</span>
+        </div>
+        <div class="social-links">
+          <a class="social-btn" href="#" title="GitHub">⌨️</a>
+          <a class="social-btn" href="#" title="LinkedIn">💼</a>
+          <a class="social-btn" href="#" title="Twitter">🐦</a>
+          <a class="social-btn" href="#" title="Instagram">📷</a>
+        </div>
+      </div>
+      <div class="contact-form">
+        <div class="form-group">
+          <label>Your Name</label>
+          <input type="text" placeholder="John Doe" id="form-name">
+        </div>
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" placeholder="john@example.com" id="form-email">
+        </div>
+        <div class="form-group">
+          <label>Message</label>
+          <textarea placeholder="Tell me about your project..." id="form-msg"></textarea>
+        </div>
+        <button class="submit-btn" id="submit-btn">Send Message →</button>
+        <div class="form-success" id="form-success">
+          ✓ Message sent! I'll get back to you soon.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div>© 2025 <span class="text-cyan">Worapach Mapatho</span>. All rights reserved.</div>
+    <div class="footer-built">BUILT WITH ❤️ &amp; <span class="text-cyan">CODE</span></div>
+    <div id="back-top" onclick="scrollTo(0,0)" title="Back to top">↑</div>
+  </footer>
+
+  <!-- LIGHTBOX MODAL -->
+  <div id="lightbox" class="lightbox">
+    <span class="lightbox-close" id="lightbox-close">&times;</span>
+    <img class="lightbox-content" id="lightbox-img">
+    <div id="lightbox-caption"></div>
+  </div>
+
+  <!-- JS FILES -->
+  <script src="js/particles.js"></script>
+  <script src="js/matrix.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    // Terminal Typewriter Effect
+    const termLines = [
+      'Initializing Robotics System...',
+      'Connecting to MicroROS...',
+      'Status: All systems GO',
+      'Reading sensor data...',
+      'Distance: 25cm',
+      'Executing mission: Win Competition!',
+    ];
+    let termIndex = 0, charIndex = 0, typing = true;
+    const termType = document.getElementById('term-type');
+    const termBody = document.getElementById('term-body');
+    function typeLine() {
+      if (termIndex >= termLines.length) {
+        setTimeout(() => { termIndex = 0; charIndex = 0; termType.innerHTML = ''; typeLine(); }, 2000);
+        return;
+      }
+      const line = termLines[termIndex];
+      if (charIndex < line.length) {
+        termType.innerHTML += line[charIndex] === ' ' ? '&nbsp;' : line[charIndex];
+        charIndex++;
+        setTimeout(typeLine, 60);
+      } else {
+        setTimeout(() => {
+          termType.innerHTML += '<br><span class="term-prompt">$</span> ';
+          charIndex = 0;
+          termIndex++;
+          setTimeout(typeLine, 400);
+        }, 700);
+      }
+    }
+    typeLine();
+  </script>
+</body>
+
+</html>
